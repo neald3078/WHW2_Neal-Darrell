@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f9f9f9;
+  color: #222;
+}
+header {
+  background-color: #2f3d4a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+}
+table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  text-align: left;
+}
+th, td {
+  padding: 10px;
+  border: 1px solid #555;
+}
+form {
+  background-color: #e0e7ef;
+  padding: 20px;
+  width: 60%;
+  margin: 20px auto;
+  border-radius: 8px;
+}
+input[type="submit"], input[type="reset"] {
+  background-color: #2f3d4a;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
